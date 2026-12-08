@@ -1,0 +1,8 @@
+SUMMIT BUSINESS SOLUTIONS
+Business Continuity Plan
+
+Objective: Protect critical business documents.
+Backup Frequency: Daily
+Backup Retention: 7 days
+Recovery Point Objective: 24 hours
+Target Recovery Time: 4 hours

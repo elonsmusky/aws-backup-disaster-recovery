@@ -1,0 +1,7 @@
+SUMMIT BUSINESS SOLUTIONS
+Invoice #001
+
+Client: Example Retail LLC
+Service: Business Consulting
+Amount: $2,500
+Payment Status: Pending

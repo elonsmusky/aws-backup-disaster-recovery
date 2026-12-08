@@ -1,0 +1,8 @@
+SUMMIT BUSINESS SOLUTIONS
+Customer Record
+
+Customer ID: CUST-001
+Company: Example Retail LLC
+Service: Business Consulting
+Contract Value: $5,000
+Status: Active
